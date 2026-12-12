@@ -1499,7 +1499,7 @@
     "currency": "EUR"
   },
   "CL=F": {
-    "name": "Crude Oil Dec 26",
+    "name": "Crude Oil Jan 27",
     "type": "unknown",
     "currency": "USD"
   },
@@ -1870,6 +1870,11 @@
     "type": "equity",
     "currency": "USD"
   },
+  "DHE1.DE": {
+    "name": "Delivery Hero SE              z",
+    "type": "equity",
+    "currency": "EUR"
+  },
   "DHER.DE": {
     "name": "Delivery Hero SE",
     "type": "equity",
@@ -2144,6 +2149,11 @@
     "name": "Endeavour Mining plc",
     "type": "equity",
     "currency": "GBp"
+  },
+  "EDV.TO": {
+    "name": "Endeavour Mining plc",
+    "type": "equity",
+    "currency": "CAD"
   },
   "EFGI.PA": {
     "name": null,
@@ -2561,6 +2571,11 @@
     "type": "equity",
     "currency": "EUR"
   },
+  "FER.MC": {
+    "name": "Ferrovial N.V.",
+    "type": "equity",
+    "currency": "EUR"
+  },
   "FERG": {
     "name": "Ferguson Enterprises Inc.",
     "type": "equity",
@@ -2807,7 +2822,7 @@
     "currency": "USD"
   },
   "GC=F": {
-    "name": "Gold Dec 26",
+    "name": "Gold Feb 27",
     "type": "unknown",
     "currency": "USD"
   },
@@ -3055,6 +3070,11 @@
     "type": "crypto",
     "currency": "USD"
   },
+  "HBR.L": {
+    "name": "Harbour Energy plc",
+    "type": "equity",
+    "currency": "GBp"
+  },
   "HCA": {
     "name": "HCA Healthcare, Inc.",
     "type": "equity",
@@ -3101,7 +3121,7 @@
     "currency": "SEK"
   },
   "HG=F": {
-    "name": "Copper Dec 26",
+    "name": "Copper Mar 27",
     "type": "unknown",
     "currency": "USD"
   },
@@ -3695,6 +3715,11 @@
   },
   "KER.PA": {
     "name": "Kering SA",
+    "type": "equity",
+    "currency": "EUR"
+  },
+  "KESKOBN0126.HE": {
+    "name": "Kesko Oyj",
     "type": "equity",
     "currency": "EUR"
   },
@@ -4422,6 +4447,11 @@
     "type": "equity",
     "currency": "USD"
   },
+  "MTLN.AT": {
+    "name": "Metlen Energy & Metals PLC",
+    "type": "equity",
+    "currency": "EUR"
+  },
   "MTLN.L": {
     "name": "Metlen Energy & Metals PLC",
     "type": "equity",
@@ -4475,6 +4505,11 @@
   "NDA SE.HE": {
     "name": null,
     "type": "unknown"
+  },
+  "NDA-FI.HE": {
+    "name": "Nordea Bank Abp",
+    "type": "equity",
+    "currency": "EUR"
   },
   "NDA-SE.ST": {
     "name": "Nordea Bank Abp",
@@ -4726,6 +4761,11 @@
     "type": "equity",
     "currency": "EUR"
   },
+  "OCTV": {
+    "name": "Octave Intelligence plc",
+    "type": "equity",
+    "currency": "USD"
+  },
   "OCTV-SDB.ST": {
     "name": "Octave Intelligence plc",
     "type": "equity",
@@ -4743,6 +4783,11 @@
   },
   "OKE": {
     "name": "ONEOK, Inc.",
+    "type": "equity",
+    "currency": "USD"
+  },
+  "OKTA": {
+    "name": "Okta, Inc.",
     "type": "equity",
     "currency": "USD"
   },
@@ -5361,6 +5406,11 @@
     "type": "equity",
     "currency": "USD"
   },
+  "RKT": {
+    "name": "Rocket Companies, Inc.",
+    "type": "equity",
+    "currency": "USD"
+  },
   "RKT.L": {
     "name": "Reckitt Benckiser Group plc",
     "type": "equity",
@@ -5799,7 +5849,7 @@
     "currency": "USD"
   },
   "SI=F": {
-    "name": "Silver Dec 26",
+    "name": "Silver Mar 27",
     "type": "unknown",
     "currency": "USD"
   },
@@ -5905,6 +5955,11 @@
     "name": "Scottish Mortgage Ord",
     "type": "equity",
     "currency": "GBp"
+  },
+  "SN": {
+    "name": "SharkNinja, Inc.",
+    "type": "equity",
+    "currency": "USD"
   },
   "SN..L": {
     "name": null,
@@ -6340,6 +6395,11 @@
     "name": "Bio-Techne Corporation",
     "type": "equity",
     "currency": "USD"
+  },
+  "TECN.SW": {
+    "name": "Tecan Group AG",
+    "type": "equity",
+    "currency": "CHF"
   },
   "TEF.MC": {
     "name": "Telefónica, S.A.",
@@ -6839,6 +6899,11 @@
     "type": "equity",
     "currency": "EUR"
   },
+  "VAR.OL": {
+    "name": "Vår Energi ASA",
+    "type": "equity",
+    "currency": "NOK"
+  },
   "VAR1.DE": {
     "name": null,
     "type": "unknown",
@@ -7118,6 +7183,11 @@
     "name": "Wihlborgs Fastigheter AB (publ)",
     "type": "equity",
     "currency": "SEK"
+  },
+  "WISA.HE": {
+    "name": "WISA Group Oyj",
+    "type": "equity",
+    "currency": "EUR"
   },
   "WISE.L": {
     "name": "Wise Group plc",
