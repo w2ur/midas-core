@@ -1499,7 +1499,7 @@
     "currency": "EUR"
   },
   "CL=F": {
-    "name": "Crude Oil Jan 27",
+    "name": "Crude Oil Feb 27",
     "type": "unknown",
     "currency": "USD"
   },
@@ -6347,7 +6347,7 @@
     "currency": "USD"
   },
   "SYY": {
-    "name": "Sysco Corporation",
+    "name": "Sysco Holdings Corporation",
     "type": "equity",
     "currency": "USD"
   },
@@ -6530,7 +6530,7 @@
     "currency": "USD"
   },
   "TLX.DE": {
-    "name": "Talanx AG",
+    "name": "Talanx SE",
     "type": "equity",
     "currency": "EUR"
   },
@@ -7315,12 +7315,12 @@
     "currency": "USD"
   },
   "XLM-EUR": {
-    "name": "Stellar EUR",
+    "name": "Stellar",
     "type": "crypto",
     "currency": "EUR"
   },
   "XLM-USD": {
-    "name": "Stellar USD",
+    "name": "Stellar",
     "type": "crypto",
     "currency": "USD"
   },
@@ -7355,12 +7355,12 @@
     "currency": "USD"
   },
   "XRP-EUR": {
-    "name": "XRP EUR",
+    "name": "XRP",
     "type": "crypto",
     "currency": "EUR"
   },
   "XRP-USD": {
-    "name": "XRP USD",
+    "name": "XRP",
     "type": "crypto",
     "currency": "USD"
   },

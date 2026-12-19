@@ -258,3 +258,23 @@ def test_committed_notices_are_well_formed_and_carry_the_watcher_outage():
     assert (outage.start, outage.end) == (date(2026, 9, 5), date(2026, 9, 19))
     assert "2026-08-24" in outage.text and "2026-09-04" in outage.text
     assert "advisory" in outage.text
+
+
+
+@pytest.mark.live_cast
+def test_experiment_end_notice_stays_out_of_the_scored_window(trader_id):
+    # Regression guard (2026-11-07): the post-mortem scores sessions up to
+    # 2026-12-16 (METHODOLOGY #experiment-end-2026-12-31). Agents told the desk
+    # is closing may trade an end game, so the notice must reach no scored
+    # session, trader or Manager. The window is checked against the UTC date at
+    # dispatch, so it starts on 12-18 (a 12-16 session running past midnight
+    # stays blind) and ends on 2027-01-01 (a 12-31 session past midnight is told).
+    notice = "experiment-end-2026-12-31"
+    for agent in (trader_id, *get_config().allocators):
+        def told(day: date, agent: str = agent) -> bool:
+            return notice in {n.id for n in active_notices(agent, day)}
+
+        assert not told(date(2026, 12, 17)), agent
+        assert told(date(2026, 12, 18)), agent
+        assert told(date(2027, 1, 1)), agent
+        assert not told(date(2027, 1, 2)), agent
