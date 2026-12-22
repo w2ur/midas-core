@@ -138,6 +138,10 @@ class TestNoReaderReferencesAdjClose:
         # pre-2026-08-07 session published, it must read that session's own
         # `adj_close or close` basis. It prices nothing that is published.
         "scripts/audit_coinflip_seams.py",
+        # Read-only post-mortem re-derivation: reproduces the design-power
+        # figures quoted from the adjusted-close weekly returns of the
+        # simulation. It prices nothing that is published.
+        "scripts/post_mortem/design_power.py",
     }
 
     def test_only_writers_read_adj_close(self) -> None:
