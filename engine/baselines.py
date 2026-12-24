@@ -17,17 +17,21 @@ Ticker choices:
   reference. URTH is the same proxy already used for msci_world in
   engine/market_data.py BENCHMARK_TICKERS.
 
-Currency is the DISPLAY currency for the series (matches the agent's home
-currency). The price ratio used to compute daily value is currency-invariant,
-so the ETF's actual trading currency (USD for VGK/URTH) is not relevant to
-the comparison. FX-noise over the short observation window is accepted as
-de minimis, matching the existing snapshot-benchmark pattern in the site.
+**Known defect: a passive benchmark is never converted.** ``currency`` on
+these rows is the agent's home currency, used as a label. The value is a
+ratio of two closes in the ETF's own trading currency, so it is a return in
+THAT currency. For a USD fund under a EUR label (VGK, URTH) it leaves out the
+whole EUR/USD move, 9.5% from 2026-04-17 to 2026-12-16, and overstates the
+lead of the four euro books measured against them. Disclosed with corrected
+figures in METHODOLOGY ``#benchmark-currency-2026-12-24``
+(``scripts/benchmark_currency.py``); left as is because published rows are
+immutable and, until the desk closes on 2026-12-31, only a fix that moves no
+published number is allowed. Do not carry this into another desk.
 
-That argument holds for one ticker's ratio and **not for the coin flip**,
-which sums several tickers' closes into one book: each close is converted
-into the series currency before it is summed, at the rate of the row's own
-date, the rule the books are valued by (``engine.valuation.book_rate``;
-``_Closes``, ``_step``; METHODOLOGY ``#coinflip-currency-2026-10-05``).
+**The coin flip does convert**: it sums several tickers' closes into one
+book, and each close is converted into the series currency before it is
+summed, at the rate of the row's own date, the rule the books are valued by
+(``engine.valuation.book_rate``; ``_Closes``, ``_step``; METHODOLOGY ``#coinflip-currency-2026-10-05``).
 """
 
 from __future__ import annotations

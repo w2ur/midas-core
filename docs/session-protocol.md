@@ -343,11 +343,12 @@ series**, both the passive benchmark and the coin flip. **Writes:** nothing; it
 returns rows.
 
 **The board does not rank on return.** It ranks on the book's own-currency
-return minus its benchmark's, which is FX-free by construction, with the raw
-converted return kept alongside as a column. A row that has **no benchmark
-series** cannot produce that figure, so it sorts null-last, on raw return
-instead. The consequence for anyone standing a desk up: **before your first
-baseline backfill you have no series at all, so every row falls into the
+return minus its benchmark's, with the raw converted return kept alongside as a
+column. That difference is free of currency effects only if the benchmark is
+quoted in the book's own currency: the benchmark series is a price ratio and is
+**not converted**. A row that has **no benchmark series** cannot produce that
+figure, so it sorts null-last, on raw return instead. The consequence for anyone
+standing a desk up: **before your first baseline backfill you have no series at all, so every row falls into the
 null-last branch and the whole board is silently ranked on a different metric
 than the one it will use tomorrow.** It does not warn, and the columns look
 identical. Backfill baselines before you read a first board.

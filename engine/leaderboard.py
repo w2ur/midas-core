@@ -200,7 +200,10 @@ def build_leaderboard_rows(
     ``return_pct`` stays the EUR-normalised return off the €10,000 anchor —
     unchanged since inception. Ranking moved to ``vs_benchmark_pp``
     (2026-08-14): the book's own-currency return minus its pre-registered
-    benchmark's return, which is FX-free by construction — raw EUR ranking
+    benchmark's return. That is FX-free only when the benchmark series is a
+    return in the book's own currency; on this desk the four euro books
+    measured against VGK and URTH are not in that case (METHODOLOGY
+    ``#benchmark-currency-2026-12-24``). Before the change, raw EUR ranking
     mixed market beta and currency translation into a skill ordering (the
     steady-eddie twins' 15pp gap was ~5pp market + ~2.4pp FX). Rows without
     a benchmark series rank after measured rows, by raw EUR return — a
